@@ -15,3 +15,24 @@ class Solution {
        return false;
     }
 }
+
+
+//(half approach)
+public boolean palindrome(int x){
+    if (x < 0 || (x % 10 == 0 && x != 0)) {
+    return false;
+}
+    int n = x;
+    int rev =0;
+    while( x > rev){
+        int ld = x % 10;
+        rev = rev * 10+ ld;
+        x = x/10;
+    }
+    if( x== rev/10 || x == rev){
+        return true;
+    }
+    return false;
+}
+//palindrome cannot start with zero, but a number ending in zero would become one starting with zero when reversed.
+
