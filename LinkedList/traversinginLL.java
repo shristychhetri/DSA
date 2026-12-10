@@ -24,7 +24,7 @@ class Node{
 }
 
 
-//traversing when linkledlist is already given
+//traversing when linkledlist is already given 
 class Main {
     public static Node convert2LL(int arr[]){
         Node head = new Node(arr[0]);
