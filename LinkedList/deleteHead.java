@@ -22,6 +22,7 @@ class Solution {
             return null;
         }
         else{
+          Node temp = head;  // to store the reference of prev head somewhere in the memory
           head = head.next;
         }
         return head;
